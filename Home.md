@@ -1,1 +1,1 @@
-Welcome to the fivem_redis wiki!
+Soon we will fill this wiki with instructions
