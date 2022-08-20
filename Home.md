@@ -1,3 +1,3 @@
-You will need the "yarn" and "webpack" fivem packages to start this script, they can found on [cfx-server-data](https://github.com/citizenfx/cfx-server-data) Oficial Repo
+The Node Source Code is Already Builded, if you edit de source of Node you will need to rebuild project. using "npm install" and "npm run build"
 
-Then you just need start the script with `ensure fivem_redis` in console or server.cfg.
+you just need start the script with `ensure fivem_redis` in console or server.cfg.
